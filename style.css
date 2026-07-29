@@ -291,6 +291,9 @@ footer {
         width: 401px;
 
     }
+    .email1 {
+        flex-wrap: wrap;
+    }
 
     .imgvdi video {
         width: 401px;
