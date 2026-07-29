@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins';
+}
+
+body {
+    background-color: #000000;
+}
+
+.btn-red {
+    background-color: #e50914;
+    color: white;
+    border: none;
+}
+
+.flex-box {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+}
+
+.btn1 {
+    font-size: 10px;
+    padding: 5.5px 15px;
+    font-weight: 600;
+    border-radius: 2px;
+    cursor: pointer;
+    margin: 0px 5px;
+
+}
+
+.btn2 {
+    font-size: 10px;
+    margin: 0px 5px;
+    cursor: pointer;
+    background-color: #0000009c;
+    color: white;
+    border: 1px solid gray;
+    border-radius: 2px;
+    padding: 5px 25px;
+    font-weight: 600;
+}
+
+
+
+.main {
+    background-image: url("assestes/images/bg.jpg");
+    background-position: center center;
+    height: 70vh;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.main .box {
+    width: 100%;
+    height: 70vh;
+    opacity: 0.69;
+    background-color: #000;
+    position: absolute;
+    top: 0;
+}
+
+span img {
+    width: 130px;
+    position: relative;
+    z-index: 10;
+}
+
+.button {
+    position: relative;
+    z-index: 10;
+}
+
+.btn-3 {
+    padding: 3px 10px;
+    font-size: 15px;
+    border-radius: 2px;
+    cursor: pointer;
+    border: none;
+    margin: 0 10px;
+}
+
+.input {
+    padding: 5px 24px;
+    font-size: 13px;
+    color: #fff;
+    border-radius: 2px;
+    border: 1px solid gray;
+    background-color: #0000009c;
+}
+
+.input::placeholder {
+    color: rgb(177, 174, 174);
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: auto;
+    height: 100px;
+}
+
+.text {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    z-index: 10;
+    font-family: 'Martel Sans', sans-serif;
+    gap: 23px;
+    padding: 0 30px;
+}
+
+.text> :nth-child(1) {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+    font-size: 30px;
+    text-align: center;
+
+}
+
+.text>:nth-child(2) {
+    font-weight: 40;
+    font-size: 20px;
+    text-align: center;
+}
+
+.text>:nth-child(3) {
+    font-weight: 400;
+    font-size: 15px;
+    text-align: center;
+}
+
+.seprtion {
+    height: 5px;
+    background-color: #797979;
+}
+
+
+.first {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 70vw;
+    margin: auto;
+    /* flex-wrap: wrap; */
+}
+
+
+.sectext {
+    display: flex;
+    flex-direction: column;
+    padding: 50px 0;
+}
+
+.sectext :nth-child(1) {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+    font-size: 30px;
+    color: white;
+}
+
+.sectext :nth-child(2) {
+    font-weight: 400;
+    font-size: 15px;
+    color: white;
+}
+
+.imgvdi {
+    position: relative;
+}
+
+.imgvdi img {
+    width: 555px;
+    position: relative;
+    z-index: 10;
+}
+
+.imgvdi video {
+    position: absolute;
+    top: 51px;
+    right: 10px;
+    width: 471px;
+
+}
+
+.faq {
+    background-color: #000;
+    color: #fff;
+}
+
+.faq h2 {
+    font-size: 48px;
+    text-align: center;
+    margin: 50px 0px 10px 0px;
+}
+
+
+
+.faq .faqbox {
+    border-radius: 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #9594944d;
+    padding: 20px;
+    max-width: 60vw;
+    margin: 2px auto;
+    cursor: pointer;
+    transition: all 0.4s ease-out;
+}
+
+.faqbox svg {
+    filter: invert(1);
+}
+
+.faqbox:hover {
+    background: #9c9b9bc7;
+}
+
+.para {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 0px 15px 0px;
+}
+
+footer {
+    color: #fff;
+    max-width: 60vw;
+    margin: auto;
+    padding: 34px;
+}
+
+.email1 {
+    margin-bottom: 50px;
+}
+
+.para1 {
+    padding: 15px 0 40px 0;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: #fff;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.footer-item a {
+    font-size: 14px;
+    color: #fff;
+}
+
+@media screen and (max-width:1300px) {
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        color: #fff;
+        gap: 25px;
+    }
+
+    .first {
+        flex-wrap: wrap;
+    }
+
+    .faq h2 {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width:560px) {
+    .imgvdi img {
+        width: 401px;
+
+    }
+
+    .imgvdi video {
+        width: 401px;
+        right: 0;
+
+    }
+
+    .para {
+        padding: 35px 40px 15px 40px;
+        text-align: center;
+    }
+
+    .btn-3 {
+        margin-top: 5px;
+    }
+}
+
+@media screen and (max-width:400px) {
+    .imgvdi img {
+        width: 395px;
+
+    }
+
+    .imgvdi video {
+        width: 395px;
+        right: 0;
+
+    }
+
+    footer {
+        max-width: 90vw;
+    }
+
+    .footer-item {
+        align-items: center;
+    }
+}
